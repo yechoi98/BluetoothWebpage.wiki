@@ -18,9 +18,16 @@ git clone https://github.com/yechoi98/BluetoothWebpage.git
 
 
 #### 웹페이지 실행
-Node.js를 사용하기 위해 https://nodejs.org로 접속후 INSTALL 버튼을 눌러 프로그램을 다운받고 설치합니다. 설치가 완료된 후 터미널에서 설치가 제대로 됐는지 확인합니다. `node -v`, `npm -v` 명령어를 입력해서 버전이 표시되면 설치가 제대로 된 것입니다.
+Node.js를 사용하기 위해 https://nodejs.org 로 접속후 INSTALL 버튼을 눌러 프로그램을 다운받고 설치합니다. 설치가 완료된 후 터미널에서 설치가 제대로 됐는지 확인합니다. `node -v`, `npm -v` 명령어를 입력해서 버전이 표시되면 설치가 제대로 된 것입니다.
 
 설치가 완료되었으면 package.json 파일 안에 기록된 dependency package들을 설치합니다. 
 ```
 npm install
 ```
+
+이제 서버를 실행시킵니다.
+```
+node index.js
+```
+웹페이지를 열고 http://localhost:3000 에 접속합니다. 접속하면 다음과 같은 웹페이지가 표시됩니다.
+![](/Users/choeyeong-eun/home.png)
