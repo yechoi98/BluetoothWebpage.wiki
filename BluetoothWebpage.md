@@ -16,3 +16,11 @@ git clone https://github.com/yechoi98/BluetoothWebpage.git
 ### 실행하기 
 블루투스 스캔을 하고 스캔한 결과를 데이터베이스에 저장하기 위해서 inquiry.py를 실행합니다. 실행하기 전에 Python이 설치된 상태여야 합니다.
 
+
+#### 웹페이지 실행
+Node.js를 사용하기 위해 https://nodejs.org로 접속후 INSTALL 버튼을 눌러 프로그램을 다운받고 설치합니다. 설치가 완료된 후 터미널에서 설치가 제대로 됐는지 확인합니다. `node -v`, `npm -v` 명령어를 입력해서 버전이 표시되면 설치가 제대로 된 것입니다.
+
+설치가 완료되었으면 package.json 파일 안에 기록된 dependency package들을 설치합니다. 
+```
+npm install
+```
