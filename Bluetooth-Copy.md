@@ -26,7 +26,7 @@ pip3 install pybluez
 ```
 pip3 install pymongo
 ```
-inquiry.py를 실행시키기 위해서는 다음과 같은 명령어를 작성합니다.
+다음과 같은 명령어로 inquiry.py를 실행시킵니다.
 ```
 python3 inquiry.py
 ```
