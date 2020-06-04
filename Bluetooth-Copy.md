@@ -21,7 +21,7 @@ inquiry.py에서 bluetooth module을 import하기 위해서는 pybluez가 설치
 ```
 pip3 install pybluez
 ```
-스캔된 결과를 MongoDB와 연동시켜 collection에 저장하기 위해서는 pymongo가 설치되어야 합니다.   
+스캔된 결과를 MongoDB와 연동시켜 collection에 insert 또는 update하기 위해서는 pymongo가 설치되어야 합니다.   
 설치 명령어는 다음과 같습니다.
 ```
 pip3 install pymongo
