@@ -38,6 +38,10 @@ Node.js를 사용하기 위해 https://nodejs.org 로 접속후 INSTALL 버튼�
 ```
 npm install
 ```
+서버를 실행하기 전에 `MONGO_DB` 로 환경변수를 만들어 자신의 Mongo DB 접속 URI를 입력합니다. 접속 URI는 다음과 같은 형식으로 작성해서 환경변수에 저장합니다.
+```
+mongodb://<dbuser>:<dbpassword>@localhost:27017/admin
+``` 
 
 이제 서버를 실행시킵니다.
 ```
