@@ -14,6 +14,7 @@ git clone https://github.com/yechoi98/BluetoothWebpage.git
 ```
 
 ### 실행하기 
+#### 블루투스 스캔
 블루투스 스캔을 하고 스캔한 결과를 데이터베이스에 저장하기 위해서 inquiry.py를 실행합니다. 실행하기 전에 Python이 설치된 상태여야 합니다.
 
 
@@ -30,4 +31,5 @@ npm install
 node index.js
 ```
 웹페이지를 열고 http://localhost:3000 에 접속합니다. 접속하면 다음과 같은 웹페이지가 표시됩니다.
+
 ![home.png](./img/home.png)
