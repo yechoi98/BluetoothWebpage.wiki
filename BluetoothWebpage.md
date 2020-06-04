@@ -32,4 +32,4 @@ node index.js
 ```
 웹페이지를 열고 http://localhost:3000 에 접속합니다. 접속하면 다음과 같은 웹페이지가 표시됩니다.
 
-![home.png](img/home.png)
+![home.png](./img/home.png)
