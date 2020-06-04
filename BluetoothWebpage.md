@@ -21,9 +21,11 @@ git clone https://github.com/yechoi98/BluetoothWebpage.git
 ```
 pip3 install pybluez
 ```
-스캔된 결과를 MongoDB와 연동시키기 위해서는 
-
-collection에 insert 또는 update하기 위해서는 pymongo가 설치되어야 합니다. 설치 명령어는 다음과 같습니다.
+MongoDB와 연동시키기 위해서는 다음 코드를 자신의 mongo 계정으로 수정해주시길 바랍니다.
+```
+client = pymongo.MongoClient(mongodb://<dbuser>:<dbpassword>@localhost:27017/admin)
+```
+스캔된 결과를 collection에 insert 또는 update하기 위해서는 pymongo가 설치되어야 합니다. 설치 명령어는 다음과 같습니다.
 ```
 pip3 install pymongo
 ```
