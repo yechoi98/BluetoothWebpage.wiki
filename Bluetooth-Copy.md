@@ -15,4 +15,14 @@ git clone https://github.com/yechoi98/BluetoothWebpage.git
 
 ### 실행하기 
 블루투스 스캔을 하고 스캔한 결과를 데이터베이스에 저장하기 위해서 inquiry.py를 실행합니다. 실행하기 전에 Python이 설치된 상태여야 합니다.
-
+inquiry.py를 실행시키기 위해서는 python3.5 이상이 제공되어야 합니다.
+inquiry.py에서 bluetooth module을 import하기 위해서는 pybluez가 설치되어야 합니다.
+설치 명령어는 다음과 같습니다.
+```
+pip3 install pybluez
+```
+스캔된 결과를 MongoDB와 연동시켜 collection에 저장하기 위해서는 pymongo가 설치되어야 합니다.
+설치 명령어는 다음과 같습니다.
+```
+pip3 install pymongo
+```
